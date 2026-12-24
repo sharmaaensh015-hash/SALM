@@ -1,4 +1,5 @@
 # Smart Application Lifecycle Manager (SALM)
+[▶ Open Dashboard (start the server first)](http://127.0.0.1:8000)
 
 An Operating Systems course project that monitors running processes, classifies how they use resources, recommends a lifecycle action, and can suspend or resume processes safely.
 

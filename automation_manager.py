@@ -62,6 +62,7 @@ class AutomationManager:
 
     def __init__(self,interval = 3):
         self.enabled = False
+        self.interval = interval
         self._stop_event = threading.Event()
         self._thread = None
         self._lock = threading.RLock()
